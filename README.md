@@ -77,7 +77,7 @@ The SDK MCP supplies guides, API types, templates, validation, static security c
 
 Registration is voluntary. It does not grant an app license, plugin installation access, compatibility approval, endorsement, or catalog listing. Do not include private media, service endpoints, client data, or credentials. Nothing is reported automatically by the SDK or your plugin. [Registration details](docs/REGISTRATION.md).
 
-The website registration page must be deployed before it can accept submissions. If it is unavailable, you may use **Issues → New issue → Register a plugin** for a public registration/discussion; GitHub issues are public, so share only non-confidential information.
+The website registration page is live. If it is unavailable, you may use **Issues → New issue → Register a plugin** for a public registration/discussion; GitHub issues are public, so share only non-confidential information.
 
 ## Cost and repeated work
 

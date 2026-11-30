@@ -14,7 +14,7 @@
 - [x] Push the SDK-only repository and verify its public ZIP and successful GitHub checks. Initial source-only commit: `10d9107`.
 - [x] Enable Issues, include the registration form and subscribe the owning account to repository activity.
 - [x] Document the private Browser Pro Studio SDK registration route and retain GitHub issues for optional public discussion.
-- [ ] Deploy the website registration page and verify real submission, private administrator visibility, and CSV export.
+- [x] Deploy the website registration page and verify a live HTTP submission, private storage/access capabilities, and the administrator CSV export callback (2026-11-30); browser admin download acceptance remains separate.
 - [ ] Verify a real public GitHub registration and its notification/email delivery separately.
 - [ ] Complete installed-app acceptance with an approved external plugin ID and a real organization CMS/DAM.
 - [ ] Test keyboard, VoiceOver, contrast and real UI states on target Macs.

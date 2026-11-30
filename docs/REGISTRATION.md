@@ -8,7 +8,7 @@ Use the [Browser Pro Studio SDK registration page](https://browserprostudio.com/
 - Optional: organization, chosen plugin ID, public project URL, SDK version, and IBP version.
 - For internal/private plugins, provide a high-level description. Source code is not required. Never include client data, private endpoints, photographs, tokens, license keys, or other secrets.
 
-Website registrations are private administrator records in Browser Pro Studio’s WordPress Signups list, categorized as `sdk`; project details are available in Comments and the administrator CSV export. They do not subscribe developers to marketing. There are no automatic registration emails. The site deployment and a real submission/admin/export check must be completed before treating this route as operational.
+Website registrations are private administrator records in Browser Pro Studio’s WordPress Signups list, categorized as `sdk`; project details are available in Comments and the administrator CSV export. They do not subscribe developers to marketing. There are no automatic registration emails. The page was deployed on 2026-11-30. A disposable live HTTP submission, private storage/access capability checks, and the actual administrator CSV export callback through WP-CLI passed; the test record was moved to Trash. A signed-in browser admin download was not exercised.
 
 ## Public GitHub discussion
 
