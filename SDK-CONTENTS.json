@@ -71,7 +71,7 @@
     },
     {
       "file": "docs/GITHUB.md",
-      "sha256": "8ec4655f06838c2537f837fed00dddee24f8cb0a6c343daeb6887ef554086866"
+      "sha256": "d544ddf6d03ef246a823614f6506f8b16fac6e95d7e3ef7fbc8356d902611cd5"
     },
     {
       "file": "docs/REGISTRATION.md",
@@ -79,7 +79,7 @@
     },
     {
       "file": "docs/roadmap.md",
-      "sha256": "78d7c204d941d296336e0ba69757733540eee81f9ceade003e3aaae42848ad83"
+      "sha256": "e33c8ee14bbaa67c5d6a18c43433216237563cdb63bf1139cbfee42dcd5b215c"
     },
     {
       "file": "tests/mcp.test.cjs",

@@ -11,7 +11,9 @@
 - [x] General-purpose AI-first README with individual, nonprofit media, agency, higher-education marketing and ecosystem examples.
 - [x] Standalone GitHub export/inventory, CI configuration and opt-in plugin registration issue form.
 - [x] Approve public GitHub destination `smgitner/imagebrowserpro-sdk` and MIT licensing for SDK/starters only; exclude the private app.
-- [ ] Push the SDK-only repository and verify downloads, CI, registration and maintainer notifications live.
+- [x] Push the SDK-only repository and verify its public ZIP and successful GitHub checks. Initial source-only commit: `10d9107`.
+- [x] Enable Issues, include the registration form and subscribe the owning account to repository activity.
+- [ ] Verify a real registration submission and notification/email delivery.
 - [ ] Complete installed-app acceptance with an approved external plugin ID and a real organization CMS/DAM.
 - [ ] Test keyboard, VoiceOver, contrast and real UI states on target Macs.
 
@@ -24,4 +26,4 @@
 - [ ] Provide an optional distributable, restricted app-diagnostics MCP; the owner’s private developer MCP is not a public endpoint.
 - [ ] Measure development time, transfers, provider costs and workflow steps before making competitive economy claims.
 
-Source/tool verification, packaging, installation, publication and external delivery are separate states. This kit is a local developer preview, not a public release or a beta readiness recommendation.
+Source/tool verification, packaging, installation, publication and external delivery are separate states. This kit is a publicly downloadable developer preview, not a beta readiness recommendation or certification of third-party plugins.

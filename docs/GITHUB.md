@@ -26,10 +26,13 @@ The owner approved public GitHub publication at the repository above and MIT lic
 ## Owner launch checklist
 
 - [x] Approve the public destination and MIT reuse license for SDK/starters only.
-- [ ] Review the source-free inventory and checks; publish only this exported repository.
-- [ ] Enable GitHub Issues and verify the **Register a plugin** form.
-- [ ] Watch Issues and verify notification delivery with an agreed test submission.
-- [ ] Verify the published README, ZIP download and CI in a clean checkout.
+- [x] Review the source-free inventory and checks; publish only this exported repository.
+- [x] Enable GitHub Issues and include the **Register a plugin** form.
+- [x] Subscribe the owning account to repository activity.
+- [ ] Verify a real registration submission and notification/email delivery. No synthetic public issue has been posted.
+- [x] Verify the published ZIP download and clean GitHub CI run.
 - [ ] Record installed-app and provider acceptance separately; do not label the preview a certified plugin platform.
 
 The included workflow runs tests, dependency auditing and package inspection. It does not publish packages or plugins, deploy IBP, access private diagnostics, send messages, or use release credentials.
+
+Published November 30, 2026: initial source-only commit `10d9107`. [The initial GitHub check run passed](https://github.com/smgitner/imagebrowserpro-sdk/actions/runs/46436384424): 14 standalone tests, dependency auditing and package inspection. The public ZIP contained 33 SDK files and no application source; its package metadata identifies this repository and the MIT license. This does not establish installed-plugin or provider acceptance.
