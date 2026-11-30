@@ -13,7 +13,9 @@
 - [x] Approve public GitHub destination `smgitner/imagebrowserpro-sdk` and MIT licensing for SDK/starters only; exclude the private app.
 - [x] Push the SDK-only repository and verify its public ZIP and successful GitHub checks. Initial source-only commit: `10d9107`.
 - [x] Enable Issues, include the registration form and subscribe the owning account to repository activity.
-- [ ] Verify a real registration submission and notification/email delivery.
+- [x] Document the private Browser Pro Studio SDK registration route and retain GitHub issues for optional public discussion.
+- [ ] Deploy the website registration page and verify real submission, private administrator visibility, and CSV export.
+- [ ] Verify a real public GitHub registration and its notification/email delivery separately.
 - [ ] Complete installed-app acceptance with an approved external plugin ID and a real organization CMS/DAM.
 - [ ] Test keyboard, VoiceOver, contrast and real UI states on target Macs.
 

@@ -1,6 +1,6 @@
 # ImageBrowserPro Plugin SDK
 
-[GitHub repository](https://github.com/smgitner/imagebrowserpro-sdk) · [Download ZIP](https://github.com/smgitner/imagebrowserpro-sdk/archive/refs/heads/main.zip) · [Register your plugin](https://github.com/smgitner/imagebrowserpro-sdk/issues/new?template=plugin-registration.yml)
+[GitHub repository](https://github.com/smgitner/imagebrowserpro-sdk) · [Download ZIP](https://github.com/smgitner/imagebrowserpro-sdk/archive/refs/heads/main.zip) · [Register your SDK use](https://browserprostudio.com/sdk-registration/)
 
 **Use Codex or Claude to build your own ImageBrowserPro integration or add-on. Describe your workflow, give the assistant this SDK and its MCP, and develop your plugin without ImageBrowserPro’s application source.**
 
@@ -73,7 +73,11 @@ The SDK MCP supplies guides, API types, templates, validation, static security c
 
 ## Tell us what you build
 
-Open this SDK repository’s **Issues → New issue → Register a plugin** when you start an integration or add-on. That lets the maintainer hear about it and follow up through the issue. Private plugins can register without sharing their code. [Registration and notification details](docs/REGISTRATION.md). Do not include private media, endpoints or credentials. Nothing is reported automatically by the SDK or your plugin.
+[Register your SDK project with Browser Pro Studio](https://browserprostudio.com/sdk-registration/) when you start an integration or add-on. Tell us who you are, what you are building, who it is for, and how you intend to use the SDK. The website form records your contact details and project summary privately for site administrators; internal projects can register without sharing source code. Optional fields include organization, plugin ID, public project URL, and SDK/IBP versions.
+
+Registration is voluntary. It does not grant an app license, plugin installation access, compatibility approval, endorsement, or catalog listing. Do not include private media, service endpoints, client data, or credentials. Nothing is reported automatically by the SDK or your plugin. [Registration details](docs/REGISTRATION.md).
+
+The website registration page must be deployed before it can accept submissions. If it is unavailable, you may use **Issues → New issue → Register a plugin** for a public registration/discussion; GitHub issues are public, so share only non-confidential information.
 
 ## Cost and repeated work
 
