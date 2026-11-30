@@ -1,0 +1,22 @@
+{
+  "name": "__PLUGIN_ID__",
+  "displayName": "Custom CMS / DAM",
+  "description": "Deliver approved JPEG export copies to the organization's configured media endpoint.",
+  "version": "0.1.0",
+  "imagebrowser": { "version": "^1.0.0" },
+  "permissions": ["network", "filesystem", "storage:local", "ui:commands"],
+  "main": "index.cjs",
+  "frontend": { "entry": "workspace.mjs", "style": "workspace.css" },
+  "sdk": { "files": ["index.cjs", "connector.cjs", "workspace.mjs", "workspace.css", "SDK-NOTICE.txt"] },
+  "contributes": {
+    "commands": [
+      { "id": "run", "title": "Deliver Export Copies", "rendererCallable": true },
+      { "id": "check", "title": "Test Connection", "rendererCallable": true }
+    ],
+    "routes": [{ "path": "/__PLUGIN_ID__", "component": "Workspace", "title": "Custom CMS / DAM" }],
+    "settings": [
+      { "key": "endpoint", "type": "string", "default": "", "description": "HTTPS media endpoint supplied by your CMS/DAM administrator" },
+      { "key": "token", "type": "string", "default": "", "secure": true, "description": "CMS/DAM API token (encrypted by the host)" }
+    ]
+  }
+}

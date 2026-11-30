@@ -1,0 +1,133 @@
+{
+  "version": "0.1.0",
+  "files": [
+    {
+      "file": "bin/ibp-plugin-sdk.cjs",
+      "sha256": "6fca5ecd561ed446b368557dec31fe5e885a9882516c971edcafb02751fb563c"
+    },
+    {
+      "file": "lib/mcp.cjs",
+      "sha256": "395472693a2133912dc9c5c2dc7257afa58dbe86f4d10a615e9e99bcb44533d3"
+    },
+    {
+      "file": "lib/project.cjs",
+      "sha256": "4d1ad273fa81481e1eaffdfe182c7c254eead553b8c470563f51b3df71f34ea8"
+    },
+    {
+      "file": "lib/review.cjs",
+      "sha256": "1b5b8af1498a8555d2ac41735f975d87cf6ab93ac3764448e0b417162e7639c1"
+    },
+    {
+      "file": "types/index.d.ts",
+      "sha256": "7e77b86c742dde98927a5eaa224fdfaf9ea96ccf2ec166bb89ec5f35e3da5d89"
+    },
+    {
+      "file": "templates/cms/connector.cjs",
+      "sha256": "4cf2f1a34f004e9a02518872b54100eec3c25be8cd0ecd1f96f387c246d190c0"
+    },
+    {
+      "file": "templates/cms/index.cjs",
+      "sha256": "59d5be3be5779bd18d10f203ef43443ac71ec0b77ced8174ff2851b93d3c524a"
+    },
+    {
+      "file": "templates/cms/plugin.json",
+      "sha256": "af41dd8fce82afdfb70efd7605d90d08a19d27ec28650623bc888a2b8360b5df"
+    },
+    {
+      "file": "templates/common/workspace.css",
+      "sha256": "4ec48f02a90db4700382f73769bc6598eec7abbeab775b784bad8702a9b10bca"
+    },
+    {
+      "file": "templates/common/workspace.mjs",
+      "sha256": "5fae117be13e502bc96a814b32e718b611483e832dd841db23665daf85d12065"
+    },
+    {
+      "file": "templates/workflow/index.cjs",
+      "sha256": "5706e7c85b620fd6098f5af3cde32d61a39767cbcb65f2760819df783f6ac603"
+    },
+    {
+      "file": "templates/workflow/plugin.json",
+      "sha256": "155cbda810b00b9280f4e800cf15af7e322eb2a2d499e771a6e31c2a5b74a2b3"
+    },
+    {
+      "file": "docs/ACCEPTANCE.md",
+      "sha256": "22dd9799359a03d8abe3700bc14643dc9cc9a00576d91b30f86cf036e6fccd4d"
+    },
+    {
+      "file": "docs/AI-ASSISTANTS.md",
+      "sha256": "b9e950cd39e737e126d6f19c3c0a0e479bf60118ca7a9c52431def57c42266bc"
+    },
+    {
+      "file": "docs/API.md",
+      "sha256": "ffc81b59ce11273d4308238cc74a9e260f597e45853da52b052b62d910a58d7b"
+    },
+    {
+      "file": "docs/CONNECTORS.md",
+      "sha256": "3e705a465a8e8b796a366782bdcd2c5bfcc777d0121341c71468eb3cb62d2504"
+    },
+    {
+      "file": "docs/ECOSYSTEM.md",
+      "sha256": "780c08ed401447edd3d770c25cf9677b075df359911a15f61d78aec36c4543e1"
+    },
+    {
+      "file": "docs/GITHUB.md",
+      "sha256": "8ec4655f06838c2537f837fed00dddee24f8cb0a6c343daeb6887ef554086866"
+    },
+    {
+      "file": "docs/REGISTRATION.md",
+      "sha256": "0d7bedb88488908e97560b68d62b710627b9d5370dfcc9e684a53dac95d45418"
+    },
+    {
+      "file": "docs/roadmap.md",
+      "sha256": "78d7c204d941d296336e0ba69757733540eee81f9ceade003e3aaae42848ad83"
+    },
+    {
+      "file": "tests/mcp.test.cjs",
+      "sha256": "7eb4029819eea8b6802309017bdd12784cb0c8f91a262d8a09b72d56ef77def3"
+    },
+    {
+      "file": "tests/sdk.test.cjs",
+      "sha256": "ec52ce8bc8b5b38d8ea2426af8115045b285cb75bb0259de024d289c38f1bcea"
+    },
+    {
+      "file": ".github/ISSUE_TEMPLATE/config.yml",
+      "sha256": "13064e7bea658e01e718b414fbb7b3b244f36411fe25ee2055c151f7b534547a"
+    },
+    {
+      "file": ".github/ISSUE_TEMPLATE/plugin-registration.yml",
+      "sha256": "fb19c2df5f2fc1bee84f643a73acd56c57b314b176bb152439ff1f0b631a28a4"
+    },
+    {
+      "file": ".github/workflows/check.yml",
+      "sha256": "ec5f027fa33ded21d4b45f3ee45e95f147cb9d07ccbb86b8f26271bfdaf919e9"
+    },
+    {
+      "file": ".gitignore",
+      "sha256": "d3b5b90014d6e1663c465c238e8894b84b3b9ba72c3ba4978641bb19f0e5d507"
+    },
+    {
+      "file": "README.md",
+      "sha256": "69428b0567a30827c44b0fc1f076353ff9a5380b05ab31da4442488da87b3152"
+    },
+    {
+      "file": "AGENTS.md",
+      "sha256": "61e9a39393c365db2d5a6a6c3a6a722f4d3bc4fef7a6e5fa3351830e71e40404"
+    },
+    {
+      "file": "CLAUDE.md",
+      "sha256": "85a57706eea50d82587deb1c899668e88a97d2525dac3473e7849a5d12e55c3a"
+    },
+    {
+      "file": "LICENSE",
+      "sha256": "a7af4bc6d4f5019aced57173a23c66ef882e898cb8e9df91e6f4d5737ddd2355"
+    },
+    {
+      "file": "package.json",
+      "sha256": "ecd3f41c8013c700d4eabba455686cef4cb2c824d297cae523b1567c3ae3170f"
+    },
+    {
+      "file": "npm-shrinkwrap.json",
+      "sha256": "3cdbe373a4a7479062e8801a6d27516039e8abfde0496c3d05eab34f76ebc701"
+    }
+  ]
+}

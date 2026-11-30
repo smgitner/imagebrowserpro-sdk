@@ -1,0 +1,15 @@
+{
+  "name": "__PLUGIN_ID__",
+  "displayName": "Custom Workflow",
+  "description": "A photographer-requested workflow using the current selection.",
+  "version": "0.1.0",
+  "imagebrowser": { "version": "^1.0.0" },
+  "permissions": ["images:read", "ui:commands"],
+  "main": "index.cjs",
+  "frontend": { "entry": "workspace.mjs", "style": "workspace.css" },
+  "sdk": { "files": ["index.cjs", "workspace.mjs", "workspace.css", "SDK-NOTICE.txt"] },
+  "contributes": {
+    "commands": [{ "id": "run", "title": "Review Selection", "rendererCallable": true }],
+    "routes": [{ "path": "/__PLUGIN_ID__", "component": "Workspace", "title": "Custom Workflow" }]
+  }
+}

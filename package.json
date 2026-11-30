@@ -1,0 +1,23 @@
+{
+  "name": "@browserprostudio/ibp-plugin-sdk",
+  "version": "0.1.0",
+  "description": "Standalone ImageBrowserPro SDK for AI-assisted integrations and add-ons",
+  "private": true,
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/smgitner/imagebrowserpro-sdk.git" },
+  "homepage": "https://github.com/smgitner/imagebrowserpro-sdk#readme",
+  "bugs": { "url": "https://github.com/smgitner/imagebrowserpro-sdk/issues" },
+  "engines": { "node": ">=22" },
+  "bin": { "ibp-plugin-sdk": "bin/ibp-plugin-sdk.cjs" },
+  "types": "types/index.d.ts",
+  "files": ["bin", "lib", "types", "templates", "docs", "tests", ".github", ".gitignore", "README.md", "AGENTS.md", "CLAUDE.md", "LICENSE", "npm-shrinkwrap.json"],
+  "scripts": { "test": "node --test tests/*.test.cjs", "check": "node bin/ibp-plugin-sdk.cjs help" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "axe-core": "4.11.0",
+    "fflate": "0.8.3",
+    "jsdom": "26.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": { "react": "18.3.1", "react-dom": "18.3.1" }
+}

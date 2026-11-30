@@ -1,0 +1,6 @@
+.plugin-sdk-workspace { padding: 1.5rem; max-width: 52rem; color: inherit; font: inherit; }
+.plugin-sdk-workspace p { line-height: 1.6; }
+.plugin-sdk-workspace button { min-height: 44px; padding: .6rem 1rem; margin: .5rem .5rem .5rem 0; font: inherit; color: ButtonText; background: ButtonFace; border: 1px solid ButtonText; border-radius: .35rem; }
+.plugin-sdk-workspace button:focus-visible { outline: 3px solid Highlight; outline-offset: 3px; }
+.plugin-sdk-workspace button:disabled { cursor: wait; }
+@media (prefers-reduced-motion: reduce) { .plugin-sdk-workspace * { animation: none; transition: none; } }
